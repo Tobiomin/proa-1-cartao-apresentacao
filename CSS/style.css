@@ -1,0 +1,79 @@
+/*1. ESTILOS GERAIS PARA A PÁGINA*/
+/*O objetivo aqui é apenas criar um fundo e centralizar nosso cartão. */
+body {
+    font-family: 'helvetica Neue', Arial, Helvetica, sans-serif; /*Uma fonte limpa e segura */
+    background-color: #e0e0e0; /*Um cinza claro para o fundo*/
+    color:#333; /*Cor de texto padrão (cinza escuro) */
+    
+    /*centralização do cartão na tela */
+    display: flex; /*O que é´display?*/
+    justify-content: center; /*Centralizar horizontalmente*/
+    min-height: 100vh; /* Garante que o body ocupe 100% da altura da tela */
+    align-items: center;    /*Centraliza Verticalmente*/
+    margin:0%; /*Remove qualquer margem padrão do body*/
+    }
+    /*2. ESTILOS DO CARTÃO - O FOCO DO NOSSO ESTUDO*/
+    .business-card {
+        /*---DIMENSÕES---*/
+        /*Define uma largura fixa para o nosso cartão*/
+        width: 400px;
+        /*---O BOX MODEL NA PRÁTICA----*/
+        /*
+         *padding: espaçamento INTERNO. Cria um respiro entre conteúdo
+         *(texto, etc) e a borda de cartão.
+         */
+         padding:30px;
+         /*
+          *border: a linha que desenha o contorno do nosso cartão.
+          *Sintaxe: espessura|estilo|cor
+          */
+          border: 1px solid #cccc;
+        /*
+         *margin: espaçamento EXTERNO. Como o body já está centralizado
+         *O cartão com flexbox, a margem não é estritamente necessaria aqui,
+         *Mas é importante saber que ela empurraria outros elementos para longe.
+         */
+         /*-----OUTROS ESTILOS VISUAIS------*/
+         background-color: #7e6f7d; /*fundo branco para o cartão*/
+         border-radius: 15px; /*Cantos levemente arredondados*/
+         box-shadow: 0 4px 8px rgba(0,0,0,0,1); /*Sombra suave para dar profundidade*/
+         text-align: center; /*centraliza todo o texto dentro do cartão*/
+    }
+         /*3 ESTILOS PARA OS ELEMENTOS DO CARTÃO*/
+         .card-name {
+            font-size: 2rem; /*32px - Tamanho grande para o nome */
+            color: #000000; /*Uma cor de destaque (azul claro)*/
+            margin-top: 0; /*Remove a margem padrão de cima do h1*/
+            margin-bottom: 5px; /*Pequeno espaçamento abaixo do nome*/
+         }
+         .card-title {
+            font-size: 1.1rem; /*17.6px-tamanho menor para o titulo*/
+            color: #000000; /*Cinza mais suave para o titulo*/
+            font-weight: 300; /*Fonte mais leve*/
+            margin-top: 0;
+            margin-bottom: 20px; /*Espaçamento maior antes da linha divisoria*/
+         }
+         .card-divider {
+            border: none; /*remove a borda padrão do "hr"*/
+            height:1px; /*Define uma altura para a linha */
+            background-color: #dddd; /*Cor cinza clara para a linha*/
+            margin: 0 auto 20px; /*Centraliza a linha e da espaçamento a linha*/
+            width: 80%; /*Faz a linha ser um pouco menor que o cartão*/
+         }
+         .card-contact {
+            font-size: 1rem; /*tamanho padrão para o contato*/
+            color:#34495e;/*Cor um pouco mais escura para o contato*/
+            margin-bottom: 10px;
+         }
+         /*ESTILO ESPECIFICO PARA O LINK DE EMAIL*/
+         .card-contact a {
+            text-decoration: none; /*Remove o sublinhado do link*/
+            color:#000000; /*Cor azul para indicar que é um link clicavel*/
+            transition:color 0.3s; /*transição suave na cor ao passar o mouse*/
+         }
+         /*Efeito ao passar o mouse sobre o link*/
+         .card-contact a:hover {
+           color: #000000; /*Escurece a cor do link*/
+         }
+
+    
